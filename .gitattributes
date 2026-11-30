@@ -1,0 +1,15 @@
+# Normalize text files, keep binaries intact.
+* text=auto
+
+*.cs      text diff=csharp
+*.xaml    text
+*.xml     text
+*.md      text
+*.json    text
+*.slnx    text
+*.csproj  text
+
+*.png     binary
+*.jpg     binary
+*.ico     binary
+*.pfx     binary

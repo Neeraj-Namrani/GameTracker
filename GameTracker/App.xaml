@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Application
+    x:Class="GameTracker.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <ResourceDictionary.ThemeDictionaries>
+
+                <!-- ================================================= -->
+                <!-- SYSTEM DEFAULT                                   -->
+                <!-- ================================================= -->
+
+                <ResourceDictionary x:Key="Default">
+
+                    <SolidColorBrush x:Key="BackgroundBrush" Color="#07070A"/>
+                    <SolidColorBrush x:Key="SidebarBrush" Color="#0B0B10"/>
+                    <SolidColorBrush x:Key="CardBrush" Color="#111117"/>
+                    <SolidColorBrush x:Key="CardHoverBrush" Color="#17131F"/>
+                    <SolidColorBrush x:Key="BorderBrush" Color="#232030"/>
+
+                    <SolidColorBrush x:Key="PurpleBrush" Color="#8B5CF6"/>
+                    <SolidColorBrush x:Key="PurpleHoverBrush" Color="#A78BFA"/>
+                    <SolidColorBrush x:Key="PurpleDarkBrush" Color="#24163A"/>
+                    <SolidColorBrush x:Key="PurpleSoftBrush" Color="#1B1230"/>
+
+                    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#A1A1AA"/>
+                    <SolidColorBrush x:Key="MutedTextBrush" Color="#6F6F7A"/>
+
+                    <SolidColorBrush x:Key="RunningBrush" Color="#4ADE80"/>
+                    <SolidColorBrush x:Key="DangerBrush" Color="#F87171"/>
+                    <SolidColorBrush x:Key="ImageBackgroundBrush" Color="#15151B"/>
+
+                    <SolidColorBrush x:Key="ChipBrush" Color="#1B1B23"/>
+                    <SolidColorBrush x:Key="NavHoverBrush" Color="#16141C"/>
+
+                    <SolidColorBrush x:Key="ButtonBackgroundBrush" Color="#18181D"/>
+                    <SolidColorBrush x:Key="ButtonForegroundBrush" Color="#F4F4F5"/>
+                    <SolidColorBrush x:Key="ButtonBorderBrush" Color="#2A2731"/>
+                    <SolidColorBrush x:Key="ButtonHoverBrush" Color="#24202C"/>
+                    <SolidColorBrush x:Key="ButtonPressedBrush" Color="#30263D"/>
+
+                    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#111116"/>
+                    <SolidColorBrush x:Key="InputForegroundBrush" Color="#F4F4F5"/>
+                    <SolidColorBrush x:Key="InputBorderBrush" Color="#302C38"/>
+
+                    <LinearGradientBrush x:Key="AccentGradientBrush"
+                                         StartPoint="0,0"
+                                         EndPoint="1,1">
+                        <GradientStop Color="#8B5CF6" Offset="0"/>
+                        <GradientStop Color="#6366F1" Offset="1"/>
+                    </LinearGradientBrush>
+
+                    <LinearGradientBrush x:Key="ArtworkOverlayBrush"
+                                         StartPoint="0.5,0"
+                                         EndPoint="0.5,1">
+                        <GradientStop Color="#00000000" Offset="0.35"/>
+                        <GradientStop Color="#99000000" Offset="1"/>
+                    </LinearGradientBrush>
+
+                </ResourceDictionary>
+
+
+                <!-- ================================================= -->
+                <!-- DARK                                              -->
+                <!-- ================================================= -->
+
+                <ResourceDictionary x:Key="Dark">
+
+                    <SolidColorBrush x:Key="BackgroundBrush" Color="#07070A"/>
+                    <SolidColorBrush x:Key="SidebarBrush" Color="#0B0B10"/>
+                    <SolidColorBrush x:Key="CardBrush" Color="#111117"/>
+                    <SolidColorBrush x:Key="CardHoverBrush" Color="#17131F"/>
+                    <SolidColorBrush x:Key="BorderBrush" Color="#232030"/>
+
+                    <SolidColorBrush x:Key="PurpleBrush" Color="#8B5CF6"/>
+                    <SolidColorBrush x:Key="PurpleHoverBrush" Color="#A78BFA"/>
+                    <SolidColorBrush x:Key="PurpleDarkBrush" Color="#24163A"/>
+                    <SolidColorBrush x:Key="PurpleSoftBrush" Color="#1B1230"/>
+
+                    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#A1A1AA"/>
+                    <SolidColorBrush x:Key="MutedTextBrush" Color="#6F6F7A"/>
+
+                    <SolidColorBrush x:Key="RunningBrush" Color="#4ADE80"/>
+                    <SolidColorBrush x:Key="DangerBrush" Color="#F87171"/>
+                    <SolidColorBrush x:Key="ImageBackgroundBrush" Color="#15151B"/>
+
+                    <SolidColorBrush x:Key="ChipBrush" Color="#1B1B23"/>
+                    <SolidColorBrush x:Key="NavHoverBrush" Color="#16141C"/>
+
+                    <SolidColorBrush x:Key="ButtonBackgroundBrush" Color="#18181D"/>
+                    <SolidColorBrush x:Key="ButtonForegroundBrush" Color="#F4F4F5"/>
+                    <SolidColorBrush x:Key="ButtonBorderBrush" Color="#2A2731"/>
+                    <SolidColorBrush x:Key="ButtonHoverBrush" Color="#24202C"/>
+                    <SolidColorBrush x:Key="ButtonPressedBrush" Color="#30263D"/>
+
+                    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#111116"/>
+                    <SolidColorBrush x:Key="InputForegroundBrush" Color="#F4F4F5"/>
+                    <SolidColorBrush x:Key="InputBorderBrush" Color="#302C38"/>
+
+                    <LinearGradientBrush x:Key="AccentGradientBrush"
+                                         StartPoint="0,0"
+                                         EndPoint="1,1">
+                        <GradientStop Color="#8B5CF6" Offset="0"/>
+                        <GradientStop Color="#6366F1" Offset="1"/>
+                    </LinearGradientBrush>
+
+                    <LinearGradientBrush x:Key="ArtworkOverlayBrush"
+                                         StartPoint="0.5,0"
+                                         EndPoint="0.5,1">
+                        <GradientStop Color="#00000000" Offset="0.35"/>
+                        <GradientStop Color="#99000000" Offset="1"/>
+                    </LinearGradientBrush>
+
+                </ResourceDictionary>
+
+
+                <!-- ================================================= -->
+                <!-- LIGHT                                             -->
+                <!-- ================================================= -->
+
+                <ResourceDictionary x:Key="Light">
+
+                    <SolidColorBrush x:Key="BackgroundBrush" Color="#F4F3F8"/>
+                    <SolidColorBrush x:Key="SidebarBrush" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="CardBrush" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="CardHoverBrush" Color="#F6F2FF"/>
+                    <SolidColorBrush x:Key="BorderBrush" Color="#E2DEEC"/>
+
+                    <SolidColorBrush x:Key="PurpleBrush" Color="#7C3AED"/>
+                    <SolidColorBrush x:Key="PurpleHoverBrush" Color="#6D28D9"/>
+                    <SolidColorBrush x:Key="PurpleDarkBrush" Color="#EDE9FE"/>
+                    <SolidColorBrush x:Key="PurpleSoftBrush" Color="#F3EFFF"/>
+
+                    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#52525B"/>
+                    <SolidColorBrush x:Key="MutedTextBrush" Color="#7A7A85"/>
+
+                    <SolidColorBrush x:Key="RunningBrush" Color="#16A34A"/>
+                    <SolidColorBrush x:Key="DangerBrush" Color="#DC2626"/>
+                    <SolidColorBrush x:Key="ImageBackgroundBrush" Color="#ECECF1"/>
+
+                    <SolidColorBrush x:Key="ChipBrush" Color="#F1EEF8"/>
+                    <SolidColorBrush x:Key="NavHoverBrush" Color="#F3EFFF"/>
+
+                    <SolidColorBrush x:Key="ButtonBackgroundBrush" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="ButtonForegroundBrush" Color="#18181B"/>
+                    <SolidColorBrush x:Key="ButtonBorderBrush" Color="#E2DEEC"/>
+                    <SolidColorBrush x:Key="ButtonHoverBrush" Color="#F1ECFF"/>
+                    <SolidColorBrush x:Key="ButtonPressedBrush" Color="#E7DEFF"/>
+
+                    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="InputForegroundBrush" Color="#18181B"/>
+                    <SolidColorBrush x:Key="InputBorderBrush" Color="#D6D1E0"/>
+
+                    <LinearGradientBrush x:Key="AccentGradientBrush"
+                                         StartPoint="0,0"
+                                         EndPoint="1,1">
+                        <GradientStop Color="#7C3AED" Offset="0"/>
+                        <GradientStop Color="#4F46E5" Offset="1"/>
+                    </LinearGradientBrush>
+
+                    <LinearGradientBrush x:Key="ArtworkOverlayBrush"
+                                         StartPoint="0.5,0"
+                                         EndPoint="0.5,1">
+                        <GradientStop Color="#00000000" Offset="0.35"/>
+                        <GradientStop Color="#99000000" Offset="1"/>
+                    </LinearGradientBrush>
+
+                </ResourceDictionary>
+
+            </ResourceDictionary.ThemeDictionaries>
+
+        </ResourceDictionary>
+    </Application.Resources>
+
+</Application>

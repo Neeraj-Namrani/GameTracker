@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "GameTracker (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "GameTracker (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
