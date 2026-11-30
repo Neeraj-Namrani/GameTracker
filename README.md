@@ -11,6 +11,7 @@ and gives you one clean place to browse, search, and launch everything.
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)
 ![WinUI 3](https://img.shields.io/badge/WinUI-3-8B5CF6)
 ![License](https://img.shields.io/badge/license-MIT-22C55E)
+![Build](https://github.com/Neeraj-Namrani/GameTracker/actions/workflows/build.yml/badge.svg)
 
 </div>
 
@@ -96,6 +97,13 @@ dotnet build GameTracker\GameTracker.csproj -p:Platform=x64
 > Windows App SDK runtime. Installing the
 > [Windows App SDK runtime](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)
 > lets it run outside Visual Studio.
+
+### Packaging
+
+To produce an installable `.msix`, use **Project → Publish → Create App Packages** in
+Visual Studio. The signing certificate is not part of this repository, so the first time
+you package, Visual Studio asks you to create or select one — that is expected. Publishing
+to the Store requires a certificate issued for your own publisher identity.
 
 ## How it works
 
