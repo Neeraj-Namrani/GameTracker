@@ -7,7 +7,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <Platforms>x86;x64;ARM64</Platforms>
     <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
-    <PublishProfile>win-$(Platform).pubxml</PublishProfile>
+    <PublishProfile Condition="Exists('$(MSBuildProjectDirectory)\Properties\PublishProfiles\win-$(Platform).pubxml')">win-$(Platform).pubxml</PublishProfile>
     <UseWinUI>true</UseWinUI>
     <WinUISDKReferences>false</WinUISDKReferences>
     <EnableMsixTooling>true</EnableMsixTooling>
@@ -47,13 +47,22 @@
 		<PublishTrimmed>False</PublishTrimmed>
 		<GenerateAppInstallerFile>False</GenerateAppInstallerFile>
 		<AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
-		<PackageCertificateThumbprint>C167706538EFD264BF97F848A051D67259B0D9C7</PackageCertificateThumbprint>
 		<AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
 		<AppxAutoIncrementPackageRevision>False</AppxAutoIncrementPackageRevision>
 		<AppxSymbolPackageEnabled>False</AppxSymbolPackageEnabled>
 		<GenerateTestArtifacts>False</GenerateTestArtifacts>
 		<AppxBundle>Never</AppxBundle>
 		<HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+	</PropertyGroup>
+
+	<!--
+		The temporary signing key is not committed. When it is present (a local
+		Visual Studio machine) packaging uses it; on a fresh clone this block is
+		skipped and Visual Studio offers to create a certificate the first time
+		you package the app.
+	-->
+	<PropertyGroup Condition="Exists('$(MSBuildProjectDirectory)\GameTracker_TemporaryKey.pfx')">
+		<PackageCertificateThumbprint>C167706538EFD264BF97F848A051D67259B0D9C7</PackageCertificateThumbprint>
 	</PropertyGroup>
 
 </Project>
