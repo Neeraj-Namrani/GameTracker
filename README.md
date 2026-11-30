@@ -35,6 +35,8 @@ a responsive card grid, and full dark/light theming.
 | :---: | :---: |
 | ![Settings in dark theme](docs/screenshots/settings-dark.png) | ![Settings in light theme](docs/screenshots/settings-light.png) |
 
+![Game details view](docs/screenshots/details-light.png)
+
 ## Features
 
 - **Automatic detection** of installed games from:
@@ -71,7 +73,7 @@ a responsive card grid, and full dark/light theming.
 **Option B — Clone with Git**
 
 ```bash
-git clone https://github.com/OWNER/GameTracker.git
+git clone https://github.com/Neeraj-Namrani/GameTracker.git
 cd GameTracker
 ```
 
